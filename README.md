@@ -161,7 +161,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost imbalanced-lear
 
 ## 👥 Authors
 
-**DevDreamers Team**
+**CodeSphere Team**
 
 ---
 
